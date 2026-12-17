@@ -1,0 +1,49 @@
+Rewards Script v5.0.0 for Windows
+
+First install
+
+1. Right-click the ZIP, choose Extract All, and open the extracted folder.
+   Keep this folder in a permanent location and connect to the internet.
+2. Double-click Install.cmd. Choose English or French in the setup window.
+   Enter your email, add a second account if needed, and review the addresses.
+   Click Install and continue once they are correct.
+   If Node.js is missing, use the button in the setup window.
+3. Use the sign-in button shown in setup each time and sign in on Microsoft's page. Each account needs
+   two sign-ins on this PC, one in the mobile-sized window and one in the
+   desktop window. Wait for the browser to close by itself after each sign-in.
+   Enter your password or approval code only on Microsoft's sign-in page.
+4. When you see Setup complete, search Start for the Rewards Script name
+   and version shown on the final screen.
+   If you use PowerToys Command Palette, search the same name there.
+   You can also double-click Start Rewards.cmd. Type YES when ready to start.
+   If you set up one account, type A at the launch prompt to add a second
+   later. The first account stays active while you link the second one.
+
+Updating an existing v4 install
+
+Extract this ZIP into a new folder. Double-click Update from v4.cmd and select
+your old Rewards folder, the one containing Start-Rewards.cmd. The updater
+copies your account emails and asks for fresh sign-ins. Your old folder stays
+available. Use the new Rewards Script v5.0.0 shortcut after setup.
+
+If you stop partway through, reopen Install.cmd. It skips saved sign-ins.
+Keep the sessions folder and .env private after setup.
+
+If Rewards keeps returning to the Microsoft sign-in page, close the running
+script and reopen Install.cmd. After reviewing your email, click Sign in again
+to refresh the saved mobile and desktop sessions.
+
+If Microsoft asks for a password during a run, the terminal shows a pause
+message. Complete sign-in in the browser window and leave it open. Rewards
+continues after verification. The pause lasts up to five minutes.
+
+The launcher checks the public Rewards Script for Windows releases on GitHub.
+It asks before installing an update. No GitHub sign-in is needed.
+
+Microsoft allows one Rewards account per person and excludes automated
+searches from qualifying for points.
+https://www.microsoft.com/en-us/servicesagreement
+
+Upstream release and license
+https://github.com/TheNetsky/Microsoft-Rewards-Script/releases/tag/v5.0.0
+See LICENSE for the upstream GPL terms.
